@@ -1,0 +1,810 @@
+{
+  "@@locale": "en",
+  "appName": "UAE Expat Money Toolkit",
+  "tagline": "Your financial companion for living and working in the UAE.",
+  "currencyAed": "AED",
+  "cancel": "Cancel",
+  "exit": "Exit",
+  "exitTitle": "Do you want to exit the application?",
+  "save": "Save",
+  "share": "Share",
+  "delete": "Delete",
+  "clear": "Clear",
+  "reset": "Reset",
+  "resetTitle": "Reset this calculator?",
+  "resetMessage": "All values on this screen will return to their defaults.",
+  "done": "Done",
+  "next": "Next",
+  "back": "Back",
+  "skip": "Skip",
+  "getStarted": "Get Started",
+  "name": "Name",
+  "item": "Item",
+  "total": "Total",
+  "month": "month",
+  "perMonth": "per month",
+  "best": "Best",
+  "compare": "Compare",
+  "remaining": "Remaining",
+  "progress": "Progress",
+  "savings": "Savings",
+  "selectDate": "Select a date",
+  "daysUnit": "days",
+  "couldNotOpen": "Could not open this link on your device.",
+  "estimateTooltip": "Editable estimate - not an official fee",
+  "estimateVerify": "Estimate. Verify the current fee before paying.",
+  "estimatesEditable": "Pre-filled values are editable estimates, not official fees.",
+  "estimatesOnly": "Estimates only",
+  "enterQuotedAmount": "Enter the amount quoted to you; this fee varies.",
+  "lastReviewed": "Last reviewed: {date}",
+  "@lastReviewed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "feesEstimateNote": "Default figures are illustrative estimates prepared on {date}. They are not official government prices.",
+  "@feesEstimateNote": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "disclaimerTitle": "Disclaimer",
+  "disclaimerText": "This application provides financial estimates and general information for educational purposes. It is not a government application, legal service, financial institution, or official fee calculator. Always verify important figures with the relevant UAE authorities.",
+  "notGovernmentApp": "Independent app. Not affiliated with any UAE government entity.",
+  "errRequired": "This field is required",
+  "errNegative": "Value cannot be negative",
+  "errPositive": "Enter a value greater than zero",
+  "errEndBeforeStart": "The end date must be after the start date",
+  "errFutureStart": "The start date cannot be in the future",
+  "errTooLarge": "This value is too large",
+  "errOutOfRange": "Value is outside the allowed range",
+  "errDateOutsideService": "The date must fall within the employment period",
+  "navHome": "Home",
+  "navCalculators": "Calculators",
+  "navPlanner": "Planner",
+  "navSettings": "Settings",
+  "onb1Title": "Welcome to UAE Expat Money Toolkit",
+  "onb1Body": "Everything you need to understand your money, manage expenses, and plan your financial life in the UAE.",
+  "onb2Title": "Calculate Your Real Salary",
+  "onb2Body": "Understand your salary, allowances, end-of-service benefits, and potential savings.",
+  "onb3Title": "Plan Your UAE Living Expenses",
+  "onb3Body": "Estimate rent, utilities, transportation, visa expenses, and everyday costs.",
+  "onb4Title": "Make Smarter Financial Decisions",
+  "onb4Body": "Compare emirates, plan your budget, and understand how much you can save.",
+  "noAccountNeeded": "No account needed. Your data stays on your device.",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "offlinePrivate": "OFFLINE AND PRIVATE",
+  "dashboardTitle": "Plan your money in the UAE with confidence",
+  "dashboardSubtitle": "Salary, gratuity, rent, visas and living costs in one place.",
+  "upcomingReminder": "Next: {name} in {days} days",
+  "@upcomingReminder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "startWithSalary": "Check my salary",
+  "addReminderShort": "Add reminder",
+  "remindersCount": "{count} reminders",
+  "@remindersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "savedCount": "Saved results: {count}",
+  "@savedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "financialTools": "Financial tools",
+  "featuredCalculator": "Featured calculator",
+  "featured": "FEATURED",
+  "featuredDesc": "Estimate your monthly budget by emirate, household and lifestyle, then see what you can save.",
+  "openCalculator": "Open calculator",
+  "financialTips": "Useful financial tips",
+  "tip1Title": "Pay yourself first",
+  "tip1": "Move a fixed amount to savings on salary day, before spending. Even 10 to 20 percent adds up quickly.",
+  "tip2Title": "Know your basic salary",
+  "tip2": "End-of-service gratuity is calculated on basic salary, not total salary. Check the split in your offer letter.",
+  "tip3Title": "Plan for move-in cash",
+  "tip3": "Deposits, agency commission and the first rent cheque are often due at once. Budget for them before signing.",
+  "tip4Title": "Compare transfer rates",
+  "tip4": "A small difference in the exchange rate can cost more than the transfer fee. Compare the amount received.",
+  "tip5Title": "Never miss a renewal",
+  "tip5": "Late renewals can lead to fines. Add reminders for your visa, Emirates ID, tenancy and insurance.",
+  "calculatorsSubtitle": "Every calculation runs on your device.",
+  "savedResults": "Saved results",
+  "savedEmpty": "No saved results yet. Use Save on any calculator result.",
+  "deleteSaved": "Delete saved result?",
+  "deleteSavedMessage": "This result will be removed from your device.",
+  "coreCalculators": "Core calculators",
+  "movingAndComparing": "Moving and comparing",
+  "plannerSubtitle": "Budget, save and stay on top of important dates.",
+  "budgetAndSavings": "Budget and savings",
+  "moneyAndCareer": "Money and career",
+  "importantDates": "Important dates",
+  "plannerPrivacyNote": "Planner data is stored only on this device. You can reset it any time in Settings.",
+  "toolGratuity": "End-of-Service Calculator",
+  "toolGratuityDesc": "Gratuity under UAE law, DIFC and ADGM",
+  "toolSalary": "Salary Calculator",
+  "toolSalaryDesc": "Breakdown, take-home and offers",
+  "toolRent": "Rent & Moving Calculator",
+  "toolRentDesc": "Move-in cash and first-year cost",
+  "toolVisa": "Visa & Emirates ID Calculator",
+  "toolVisaDesc": "Residency, family and renewals",
+  "toolCostOfLiving": "Cost of Living Calculator",
+  "toolCostOfLivingDesc": "Monthly budget by emirate",
+  "toolPlanner": "UAE Financial Planner",
+  "toolPlannerDesc": "Budget, goals and reminders",
+  "toolFirst30": "First 30 Days in UAE",
+  "toolFirst30Desc": "Arrival budget checklist",
+  "toolCompare": "Dubai vs Abu Dhabi vs Sharjah",
+  "toolCompareDesc": "Compare emirates side by side",
+  "toolSavings": "Savings Calculator",
+  "toolSavingsDesc": "Reach a savings goal",
+  "toolRemittance": "Currency & Remittance Planner",
+  "toolRemittanceDesc": "Cost of sending money home",
+  "toolBudget": "Monthly Budget Planner",
+  "toolBudgetDesc": "Income, expenses and savings rate",
+  "toolEmergency": "Emergency Fund Calculator",
+  "toolEmergencyDesc": "3, 6 or 12 months of expenses",
+  "toolOffers": "Job Offer Comparison",
+  "toolOffersDesc": "Compare two or more offers",
+  "toolReminders": "Expiry Reminders",
+  "toolRemindersDesc": "Visa, Emirates ID, tenancy, insurance",
+  "calculationBreakdown": "Calculation breakdown",
+  "importantNotes": "Important notes",
+  "detailedBreakdown": "DETAILED BREAKDOWN",
+  "saveResult": "Save result",
+  "savedConfirmation": "Saved on this device",
+  "exportDetailedReport": "Export detailed report",
+  "detailedReport": "Detailed report",
+  "detailedReportExplain": "Watch a short optional video ad to export the full report with every line of the breakdown and assumptions. The basic Share option is always free.",
+  "watchAndExport": "Watch and export",
+  "rewardNotEarned": "The video was closed early, so the report was not exported.",
+  "legalSource": "Legal source",
+  "legalSources": "Legal sources",
+  "assumptions": "Assumptions",
+  "verifyOfficialFees": "Verify official fees",
+  "officialSourcesTitle": "Where to verify fees",
+  "employmentDetails": "Employment details",
+  "jurisdiction": "Employment jurisdiction",
+  "jurFederal": "UAE Labour Law",
+  "jurDifc": "DIFC",
+  "jurAdgm": "ADGM",
+  "basicMonthlySalary": "Basic monthly salary",
+  "basicSalaryHelper": "Basic salary only, excluding housing and other allowances.",
+  "startDate": "Start date",
+  "endDate": "Last working day",
+  "employmentType": "Employment type",
+  "fullTime": "Full-time",
+  "partTime": "Part-time",
+  "partTimePercent": "Contracted hours vs full-time",
+  "partTimeHelper": "For example 50 if you work half of full-time hours.",
+  "unpaidAbsenceDays": "Unpaid absence days",
+  "unpaidAbsenceHelper": "Days of unpaid leave or absence are not counted as service.",
+  "altSchemeCovered": "Enrolled in the alternative savings scheme",
+  "altSchemeHelper": "Optional federal scheme where the employer pays monthly contributions instead of gratuity.",
+  "altSchemeJoinDate": "Date you joined the scheme",
+  "adgmSchemeToggle": "Employer pays into a pension or savings scheme",
+  "adgmSchemeHelper": "If you chose a scheme instead of gratuity, gratuity is not estimated.",
+  "dailyWageBasis": "Daily wage method",
+  "basis30": "Basic / 30 days",
+  "basis365": "Basic x 12 / 365 days",
+  "gratuityEmpty": "Enter your basic salary and start date to see your estimate.",
+  "estimatedGratuity": "Estimated gratuity",
+  "dailyBasicWage": "Daily basic wage",
+  "schemeContributions": "Estimated scheme contributions",
+  "totalEstimatedBenefit": "Total estimated benefit",
+  "servicePeriod": "Service period",
+  "countedServiceDays": "Counted service days",
+  "serviceYears": "Service in years",
+  "firstFiveYears": "First five years",
+  "additionalYears": "Additional years",
+  "maximumLimit": "Applicable maximum",
+  "noCap": "No cap applied",
+  "periodText": "{years} y, {months} m, {days} d",
+  "@periodText": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      },
+      "months": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "yearsAtDays": "{years} years x {days} days",
+  "@yearsAtDays": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "schemeYearsHint": "Covered period: {years} years",
+  "@schemeYearsHint": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      }
+    }
+  },
+  "gratuityDisclaimer": "This is an estimate, not an official settlement. Your final dues depend on your contract, any unpaid leave, deductions and the decision of your employer or the competent authority.",
+  "gnNotEligible": "Not eligible yet: at least one year of continuous service is generally required.",
+  "gnCapApplied": "Limited to the maximum of two years of basic wage.",
+  "gnPartTime": "Part-time gratuity is reduced in proportion to contracted hours.",
+  "gnBasicOnly": "Gratuity is based on the last basic wage only; allowances are excluded.",
+  "gnAltScheme": "Service before joining the savings scheme earns gratuity; service after it is covered by employer contributions of 5.83% (first 5 years) or 8.33% of basic wage.",
+  "gnReturnsExcluded": "Investment returns on scheme contributions are not included and depend on the fund.",
+  "gnDifcDews": "Since February 2020 DIFC employers pay DEWS (or a qualifying scheme) contributions of 5.83% of basic wage, rising to 8.33% after five years of service.",
+  "gnDifcPreDews": "Gratuity for service before February 2020 is estimated on your current basic wage; the actual amount may use the wage at that time.",
+  "gnAdgmNoCap": "ADGM Employment Regulations 2024 removed the two-year cap that applied previously. Check your contract.",
+  "gnAdgmScheme": "You indicated an employer scheme replaces gratuity, so no statutory gratuity is shown.",
+  "gnPreLaw": "Service before 2 February 2022 may be subject to transitional rules from the previous labour law, for example in resignation cases.",
+  "gnUnpaidAbsence": "Unpaid absence days were excluded from the service period.",
+  "monthlyPackage": "Monthly package",
+  "basicSalary": "Basic salary",
+  "housingAllowance": "Housing allowance",
+  "transportAllowance": "Transport allowance",
+  "foodAllowance": "Food allowance",
+  "otherAllowances": "Other allowances",
+  "otherDeductions": "Other monthly deductions",
+  "deductionsHelper": "For example loan repayments or salary advances. Not everyone has deductions.",
+  "pensionContribution": "Pension contribution",
+  "pensionNone": "None",
+  "pensionPercent": "Percent of basic salary",
+  "pensionFixed": "Fixed monthly amount",
+  "pensionRate": "Pension rate",
+  "pensionAmount": "Pension amount",
+  "pensionHelper": "Only applies to employees registered with a pension authority. Use the rate on your payslip.",
+  "salaryEmpty": "Enter your basic salary to see the breakdown.",
+  "takeHomeMonthly": "Estimated take-home pay",
+  "grossMonthly": "Total monthly salary",
+  "annualGross": "Annual gross income",
+  "annualNet": "Annual estimated net income",
+  "basicShare": "Basic salary share",
+  "allowancesShare": "Allowances share",
+  "totalAllowances": "Total allowances",
+  "totalDeductions": "Total deductions",
+  "totalSalary": "Total salary",
+  "salaryComposition": "Salary composition",
+  "salaryNoTaxNote": "The UAE has no personal income tax on salaries.",
+  "salaryAssumptions": "Deductions differ between employees. Only the deductions you enter are applied; nothing is assumed automatically.",
+  "saveAsJobOffer": "Save as a job offer to compare",
+  "offerName": "Offer name",
+  "offerNameHint": "For example: Company A",
+  "offerDefaultName": "Offer {number}",
+  "@offerDefaultName": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "offerSaved": "Offer saved",
+  "addOffer": "Add offer",
+  "editOffer": "Edit offer",
+  "saveOffer": "Save offer",
+  "deleteOffer": "Delete offer?",
+  "deleteOfferMessage": "This offer will be removed from your device.",
+  "offerIncomplete": "Incomplete offer",
+  "offersIntro": "Save two or three job offers to compare total salary, basic salary, allowances and take-home pay.",
+  "offersEmpty": "No offers yet. Tap Add offer to start.",
+  "offersNote": "A higher basic salary also increases end-of-service gratuity. Consider benefits such as flights, medical cover and schooling too.",
+  "takeHomeComparison": "Take-home pay comparison",
+  "comparisonTable": "Comparison table",
+  "differenceVsBest": "Difference vs best",
+  "bestTakeHome": "Highest take-home",
+  "propertySection": "Property",
+  "emirate": "Emirate",
+  "propertyType": "Property type",
+  "annualRent": "Annual rent",
+  "rentPrefillHelper": "Pre-filled with a rough estimate. Enter the actual rent you are offered.",
+  "numberOfCheques": "Number of rent cheques",
+  "chequesCount": "{count} cheques",
+  "@chequesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moveInCosts": "Move-in costs",
+  "securityDeposit": "Security deposit",
+  "refundable": "Refundable",
+  "nonRefundable": "Not refundable",
+  "agencyCommission": "Agency commission",
+  "commissionHelper": "Percent of annual rent. Often around 5% for brokered rentals.",
+  "vatOnCommission": "Add 5% VAT to commission",
+  "vat": "VAT",
+  "registrationFeeLabel": "{name} fee",
+  "@registrationFeeLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "municipalityFeePct": "Municipality / housing fee",
+  "municipalityHelper": "Percent of annual rent charged to expatriate tenants in some emirates, usually billed monthly.",
+  "municipalityFee": "Municipality / housing fee",
+  "utilityDepositLabel": "{provider} deposit",
+  "@utilityDepositLabel": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "connectionFees": "Connection fees",
+  "movingCost": "Moving expenses",
+  "otherOneTime": "Other one-time costs",
+  "monthlyCosts": "Monthly costs",
+  "utilitiesBill": "{provider} bill",
+  "@utilitiesBill": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "chillerCooling": "Chiller / cooling",
+  "rentEmpty": "Enter the annual rent to see your costs.",
+  "initialCashRequired": "Initial cash required",
+  "initialCashCaption": "First cheque, deposits and one-time fees",
+  "monthlyAllIn": "Monthly all-in",
+  "monthlyRentEquivalent": "Monthly rent equivalent",
+  "monthlyRecurring": "Monthly recurring costs",
+  "refundableDeposits": "Refundable deposits",
+  "nonRefundableFees": "Non-refundable fees",
+  "initialCashSplit": "Initial cash split",
+  "firstCheque": "First rent cheque",
+  "movingAndOther": "Moving and other",
+  "oneTimeExpenses": "One-time expenses",
+  "firstYearCost": "Total first-year accommodation cost",
+  "firstYearHint": "Excludes refundable deposits",
+  "expenseExplanations": "What each expense means",
+  "explainDeposit": "Held by the landlord and returned at the end of the tenancy, minus any damage. Commonly about 5% of annual rent for apartments and 10% for villas.",
+  "explainCommission": "Paid to the real estate agent when the tenancy is agreed. VAT at 5% applies to the commission.",
+  "explainRegistration": "Official registration or attestation of the tenancy contract. The system and fee differ by emirate, so enter the amount you are quoted.",
+  "explainMunicipality": "Some emirates charge expatriate tenants a fee based on annual rent, usually added to the utility bill. Set to 0 if it does not apply.",
+  "explainUtilityDeposit": "A refundable deposit to open an electricity and water account, returned when you close it.",
+  "explainCooling": "Buildings with district cooling may bill air-conditioning separately from electricity.",
+  "explainCheques": "Fewer cheques usually means more cash upfront but may lower the rent. The first cheque is due at signing.",
+  "propStudio": "Studio",
+  "propOneBed": "1-bedroom",
+  "propTwoBed": "2-bedroom",
+  "propThreeBed": "3-bedroom",
+  "propVilla": "Villa",
+  "propShared": "Shared accommodation",
+  "utilDewa": "DEWA",
+  "utilTaqa": "TAQA distribution",
+  "utilSewa": "SEWA",
+  "utilEtihadWe": "Etihad Water & Electricity",
+  "regEjari": "Ejari",
+  "regTawtheeq": "Tawtheeq",
+  "regMunicipality": "Tenancy attestation",
+  "emirateDubai": "Dubai",
+  "emirateAbuDhabi": "Abu Dhabi",
+  "emirateSharjah": "Sharjah",
+  "emirateAjman": "Ajman",
+  "emirateRak": "Ras Al Khaimah",
+  "emirateFujairah": "Fujairah",
+  "emirateUaq": "Umm Al Quwain",
+  "applicationDetails": "Application details",
+  "visaCategory": "Visa category",
+  "visaEmployment": "Employment residency",
+  "visaFamily": "Family sponsorship",
+  "visaSpouse": "Spouse sponsorship",
+  "visaChild": "Child sponsorship",
+  "visaDomestic": "Domestic worker sponsorship",
+  "visaResidenceRenewal": "Residence renewal",
+  "visaEidRenewal": "Emirates ID renewal",
+  "newApplication": "New application",
+  "renewal": "Renewal",
+  "familyMembers": "Number of family members",
+  "eidValidityYears": "Emirates ID validity (years)",
+  "insideUae": "Applicant is already inside the UAE",
+  "insideUaeHelper": "Adds a change-of-status cost instead of entering from abroad.",
+  "includeInsurance": "Include health insurance",
+  "includeInsuranceHelper": "Health insurance is required for residency. Premiums vary widely by plan and age.",
+  "employerPays": "Employer pays",
+  "employerPaysHelper": "UAE Labour Law requires employers to bear employment visa costs.",
+  "employerPaysNote": "Under UAE Labour Law, recruitment and employment residency costs are the employer's responsibility and must not be charged to the worker.",
+  "domesticWorkerNote": "Domestic worker sponsorship has additional requirements and fees set by MOHRE and licensed recruitment centres. Verify with an approved centre.",
+  "childMedicalNote": "Children under 18 are generally not required to take the residency medical test, so it is not included.",
+  "costPerPerson": "Cost per person",
+  "eidPerYearHelper": "Multiplied by the validity period in years.",
+  "viEntryPermit": "Entry permit",
+  "viStatusChange": "Change of status",
+  "viResidence": "Residence visa issuance",
+  "viEidPerYear": "Emirates ID fee per year",
+  "viEidService": "Emirates ID service fees",
+  "viMedical": "Medical fitness test",
+  "viTyping": "Typing and service centre fees",
+  "viInsurance": "Health insurance",
+  "visaEstimateWarning": "Government fees change and depend on visa type, emirate, validity, urgency and your circumstances. None of the default figures is an official fee. Check the final amount with ICP, GDRFA or your typing centre before paying.",
+  "totalEstimatedCost": "Total estimated cost",
+  "perPerson": "Per person",
+  "persons": "Persons",
+  "payableByYou": "Payable by you",
+  "visaCosts": "Visa costs",
+  "eidCosts": "Emirates ID costs",
+  "medicalCosts": "Medical costs",
+  "otherAdminCosts": "Other administrative costs",
+  "costSplit": "Cost split",
+  "yourProfile": "Your profile",
+  "monthlyNetIncome": "Monthly take-home salary",
+  "monthlyNetIncomeHelper": "Optional. Used to calculate what you can save.",
+  "household": "Household",
+  "hhSingle": "Single",
+  "hhCouple": "Couple",
+  "hhCoupleOne": "Couple with one child",
+  "hhCoupleTwo": "Couple with two children",
+  "hhCustom": "Custom family size",
+  "adults": "Adults",
+  "children": "Children",
+  "accommodation": "Accommodation",
+  "accShared": "Shared room",
+  "accOneBed": "One-bedroom apartment",
+  "accTwoBed": "Two-bedroom apartment",
+  "accThreeBed": "Three-bedroom apartment",
+  "accWithFamily": "Living with family",
+  "livingStandard": "Living standard",
+  "stdBudget": "Budget",
+  "stdComfortable": "Comfortable",
+  "stdPremium": "Premium",
+  "presetsNote": "Changing these options refreshes the estimates below. Edit any amount to match your situation.",
+  "groupHousing": "Housing",
+  "groupFood": "Food",
+  "groupTransport": "Transportation",
+  "groupFamily": "Family",
+  "groupPersonal": "Personal",
+  "ciRent": "Rent",
+  "ciElectricity": "Electricity",
+  "ciWater": "Water",
+  "ciCooling": "Cooling",
+  "ciInternet": "Internet",
+  "ciGroceries": "Groceries",
+  "ciRestaurants": "Restaurants",
+  "ciCoffee": "Coffee and snacks",
+  "ciPublicTransport": "Public transport",
+  "ciFuel": "Fuel",
+  "ciCarMaintenance": "Car maintenance",
+  "ciParking": "Parking",
+  "ciSalik": "Road tolls (Salik / Darb)",
+  "ciTaxi": "Taxi",
+  "ciSchoolFees": "School fees",
+  "ciChildcare": "Childcare",
+  "ciChildActivities": "Children activities",
+  "ciMobile": "Mobile phone",
+  "ciClothing": "Clothing",
+  "ciEntertainment": "Entertainment",
+  "ciGym": "Gym",
+  "ciHealthcare": "Healthcare",
+  "ciInsurance": "Insurance",
+  "ciOther": "Other expenses",
+  "monthlyExpenses": "Estimated monthly expenses",
+  "annualExpenses": "Estimated annual expenses",
+  "remainingSalary": "Remaining salary",
+  "savingsRate": "Savings percentage",
+  "monthlySavings": "Monthly savings",
+  "annualSavings": "Annual savings",
+  "shortfallWarning": "Your expenses exceed your income by {amount} per month.",
+  "@shortfallWarning": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "spendingByCategory": "Spending by category",
+  "colAssumptions": "Defaults are rough planning assumptions based on typical prices, scaled by emirate, household size and living standard. They are not survey data. Rents vary greatly by area.",
+  "monthlyIncomeSection": "Monthly income",
+  "monthlySalary": "Monthly salary",
+  "bcUtilities": "Utilities",
+  "budgetEmpty": "Enter your monthly salary to see your budget.",
+  "monthlyDeficit": "Monthly deficit",
+  "totalExpenses": "Total expenses",
+  "whereMoneyGoes": "Where your money goes",
+  "budgetTipDeficit": "You are spending more than you earn. Start with the largest category and look for savings there.",
+  "budgetTipGood": "Great: you are saving 20% or more of your income.",
+  "budgetTipLow": "Many planners suggest saving at least 20% of income. Small changes in housing or transport can help.",
+  "essentialMonthlyExpenses": "Essential monthly expenses",
+  "essentialExpensesHelper": "Rent, food, utilities, transport, school fees and loan payments.",
+  "coverage": "Coverage",
+  "monthsCount": "{count} months",
+  "@monthsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "currentSavings": "Current savings",
+  "monthlySavingAmount": "Amount you can save each month",
+  "emergencyEmpty": "Enter your essential monthly expenses.",
+  "recommendedFund": "Recommended emergency fund",
+  "monthsOfExpenses": "{count} months of essential expenses",
+  "@monthsOfExpenses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stillNeeded": "Still needed",
+  "enterMonthlySaving": "Enter a monthly saving amount to estimate the timeline.",
+  "goalReached": "Goal reached.",
+  "monthsToGoal": "About {count} months to reach your target.",
+  "@monthsToGoal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emergencyTip": "Expats often keep a larger buffer because a job change can affect residency. Six months or more is a common target.",
+  "savingsTarget": "Savings target",
+  "monthlyContribution": "Monthly contribution",
+  "targetDateOptional": "Target date (optional)",
+  "clearDate": "Clear date",
+  "savingsEmpty": "Enter a savings target to begin.",
+  "remainingAmount": "Remaining amount",
+  "estimatedCompletion": "Estimated completion: {date}",
+  "@estimatedCompletion": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "requiredMonthlySaving": "Required monthly saving",
+  "monthsToDeadline": "Months to target date",
+  "savingsNoInterest": "Calculations do not include interest or investment returns.",
+  "rateVerifyWarning": "No live exchange rates are used. Enter the rate quoted by your bank or exchange house and verify it before sending.",
+  "amountToSend": "Amount to send",
+  "destinationCountry": "Destination country",
+  "currencyCode": "Currency code",
+  "destinationCurrencyShort": "units",
+  "exchangeRateLabel": "Exchange rate (1 AED = ? {code})",
+  "@exchangeRateLabel": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "exchangeRateHelper": "How many units of the destination currency you get for 1 AED.",
+  "transferFee": "Transfer fee",
+  "percentFee": "Percentage fee",
+  "remittanceEmpty": "Enter the amount and exchange rate.",
+  "estimatedReceived": "Estimated amount received",
+  "totalAedRequired": "Total AED required",
+  "totalTransferCost": "Total transfer cost",
+  "effectiveRate": "Effective rate after fees",
+  "costPercent": "Fees as % of total paid",
+  "rateUsed": "Rate used",
+  "first30Intro": "Plan the cash you need for your first month. Tick items as you pay them; amounts are editable estimates for one person.",
+  "recommendedArrivalBudget": "Recommended arrival budget",
+  "arrivalBudgetCaption": "Includes emergency money and a contingency buffer",
+  "paidItems": "Paid",
+  "firstMonthCost": "Estimated first-month cost",
+  "minimumStartingFunds": "Minimum starting funds",
+  "emergencyReserve": "Emergency reserve",
+  "contingencyBuffer": "Contingency buffer",
+  "paidSoFar": "Paid so far: {amount}",
+  "@paidSoFar": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "checklist": "Checklist",
+  "checklistHint": "Tick an item when it is paid",
+  "contingencyPct": "Contingency buffer",
+  "contingencyHelper": "Extra margin on top of planned costs for surprises.",
+  "f30TempAccommodation": "Temporary accommodation",
+  "f30InitialRent": "Initial rent payment",
+  "f30SecurityDeposit": "Security deposit",
+  "f30Commission": "Agency commission",
+  "f30Transport": "Transportation",
+  "f30Food": "Food",
+  "f30Sim": "SIM card",
+  "f30UtilityDeposits": "Utility deposits",
+  "f30Household": "Household essentials",
+  "f30Visa": "Visa-related expenses",
+  "f30Emergency": "Emergency money",
+  "selectEmirates": "Emirates to compare",
+  "selectEmiratesHint": "Select two or more",
+  "selectAtLeastTwo": "Select at least two emirates to compare.",
+  "compareAssumptionText": "Figures are monthly estimates for a comfortable lifestyle and are fully editable. Results depend entirely on these assumptions; no emirate is always cheaper.",
+  "monthlyTotalByEmirate": "Monthly total by emirate",
+  "compareConclusion": "Under your assumptions, {cheapest} is lowest at {amount} per month, {spread} less than {highest}.",
+  "@compareConclusion": {
+    "placeholders": {
+      "cheapest": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "highest": {
+        "type": "String"
+      },
+      "spread": {
+        "type": "String"
+      }
+    }
+  },
+  "editFiguresFor": "Edit figures for {emirate}",
+  "@editFiguresFor": {
+    "placeholders": {
+      "emirate": {
+        "type": "String"
+      }
+    }
+  },
+  "addReminder": "Add reminder",
+  "editReminder": "Edit reminder",
+  "saveReminder": "Save reminder",
+  "reminderSaved": "Reminder saved",
+  "deleteReminder": "Delete reminder?",
+  "deleteReminderMessage": "The reminder and its scheduled notifications will be removed.",
+  "reminderType": "Type",
+  "remVisa": "Visa expiry",
+  "remEid": "Emirates ID expiry",
+  "remTenancy": "Tenancy contract expiry",
+  "remInsurance": "Insurance renewal",
+  "remOther": "Other important date",
+  "titleOptional": "Title (optional)",
+  "expiryDate": "Expiry or renewal date",
+  "remindMe": "Remind me",
+  "daysBefore": "{count} days before",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onTheDayNote": "You are also notified on the day itself at 9:00.",
+  "notesOptional": "Notes (optional)",
+  "remindersEmpty": "No reminders yet.",
+  "remindersInfo": "Reminders are local notifications stored only on this device. Delivery depends on notification permission, battery optimisation and system settings, and may be delayed slightly.",
+  "notificationsOff": "Notifications are turned off for this app, so reminders cannot alert you.",
+  "allowNotifications": "Allow notifications",
+  "daysLeft": "{count} days left",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "expiresToday": "Expires today",
+  "expiredDaysAgo": "Expired {count} days ago",
+  "@expiredDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifTitleSoon": "{name} is coming up",
+  "@notifTitleSoon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTitleToday": "{name} is today",
+  "@notifTitleToday": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notifBodyDays": "{count} days left. Plan your renewal now.",
+  "@notifBodyDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifBodyToday": "This date is today. Check what needs to be renewed.",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themeSystem": "System Default",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "application": "Application",
+  "replayTutorial": "Replay first-launch tutorial",
+  "privacyPolicy": "Privacy policy",
+  "adPrivacyChoices": "Ad privacy choices",
+  "termsConditions": "Terms and conditions",
+  "aboutApp": "About the application",
+  "appVersion": "App version",
+  "feedback": "Feedback",
+  "rateApp": "Rate the App",
+  "rateAppSubtitle": "Opens the Google Play listing",
+  "shareApp": "Share application",
+  "shareAppMessage": "I use UAE Expat Money Toolkit to plan my finances in the UAE:",
+  "contactDeveloper": "Contact developer",
+  "contactNotConfigured": "A contact address has not been set up yet. Please use the Google Play listing to send feedback.",
+  "exitBehavior": "Exit behavior",
+  "confirmBeforeExit": "Confirm before exiting",
+  "confirmBeforeExitSubtitle": "Ask before closing the app with the back button",
+  "dataManagement": "Data management",
+  "clearSavedCalculations": "Clear saved calculations",
+  "clearSavedMessage": "All saved results will be permanently deleted from this device.",
+  "resetPlanner": "Reset financial planner",
+  "resetPlannerMessage": "Budget, emergency fund, savings goal, transfer, first 30 days and job offers will be cleared.",
+  "clearAllData": "Clear all local data",
+  "clearAllDataSubtitle": "Deletes everything, including settings and reminders",
+  "clearAllMessage": "Everything stored by this app on your device will be deleted, reminders will be cancelled and the tutorial will show again. This cannot be undone.",
+  "deleteEverything": "Delete everything",
+  "privacyEffective": "Effective date: {date}",
+  "@privacyEffective": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "openOnlineVersion": "Open online version",
+  "privacyS1Title": "Summary",
+  "privacyS1": "UAE Expat Money Toolkit works without an account and without our own servers. The salaries, expenses, dates and other figures you enter are processed and stored only on your device.",
+  "privacyS2Title": "Data stored on your device",
+  "privacyS2": "Settings (language, theme, exit confirmation, tutorial status), calculations you choose to save, planner values, job offers and reminders are stored in the app's private storage. We never receive them. They are deleted when you use the clear options in Settings or uninstall the app.",
+  "privacyS3Title": "Advertising",
+  "privacyS3": "The app shows ads through Google AdMob. Google may collect and process device identifiers (such as the advertising ID), IP address, approximate location, and ad interaction data to serve and measure ads, as described in Google's privacy policy. Where required, you are asked for consent, and you can change your choices from Settings. Your financial inputs are never shared with advertisers.",
+  "privacyS4Title": "Notifications",
+  "privacyS4": "Reminders are scheduled locally on your device. The notification permission is used only to show the reminders you create.",
+  "privacyS5Title": "Permissions",
+  "privacyS5": "Internet access (for ads), notifications and restoring reminders after a restart. The app does not request access to contacts, photos, files, camera, microphone or precise location.",
+  "privacyS6Title": "Sharing",
+  "privacyS6": "When you tap Share, the text you see is passed to the app you select. Nothing is shared automatically.",
+  "privacyS7Title": "Children and changes",
+  "privacyS7": "The app is intended for adults managing their finances. This policy may be updated; the effective date above shows the latest version.",
+  "termsS1Title": "Educational estimates",
+  "termsS1": "All results are estimates for general information and education. They are not legal, tax, financial or immigration advice.",
+  "termsS2Title": "No official status",
+  "termsS2": "This is an independent application. It is not a government application, legal service, financial institution or official fee calculator, and it is not affiliated with any UAE authority.",
+  "termsS3Title": "Verify before acting",
+  "termsS3": "Laws, fees and rates change. Always verify important figures with the relevant authority, your employer, landlord or financial provider before making decisions.",
+  "termsS4Title": "Limitation of liability",
+  "termsS4": "The app is provided as is. To the extent permitted by law, the developer is not liable for losses arising from reliance on its estimates.",
+  "termsS5Title": "Advertising",
+  "termsS5": "The app is free and supported by ads. Optional rewarded ads unlock extra exports; core calculations are always free.",
+  "aboutTitle": "About",
+  "aboutBody": "UAE Expat Money Toolkit helps people moving to or living in the United Arab Emirates understand salaries, end-of-service gratuity, rent, visa costs and living expenses. Everything works offline and stays on your device.",
+  "openSourceLicenses": "Open-source licenses"
+}
