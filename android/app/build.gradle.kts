@@ -56,6 +56,10 @@ android {
 
     buildTypes {
         release {
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
             // Uses the upload key when android/key.properties exists; otherwise falls
             // back to debug keys so a test APK can still be produced (not for Play upload).
             signingConfig = if (hasReleaseKeystore) {
